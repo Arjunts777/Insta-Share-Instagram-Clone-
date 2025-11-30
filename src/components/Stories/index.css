@@ -1,0 +1,72 @@
+@media screen and (max-width: 767px) {
+  .story-container {
+    padding-left: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .storyImg {
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    align-self: center;
+  }
+
+  .userName {
+    font-weight: 400;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    color: #262626;
+  }
+}
+
+.slick-prev:before,
+.slick-next:before {
+  color: black;
+}
+
+.slider-container {
+  font-family: Roboto;
+  list-style: none;
+  width: 95%;
+  margin: auto;
+}
+
+.story-container {
+  padding-left: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+}
+
+.storyImg {
+  height: 78px;
+  width: 78px;
+  left: 204px;
+  top: 345px;
+  border-radius: 50%;
+}
+
+.userName {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 24px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  width: 78px;
+  color: #262626;
+}
+
+.user-stories-loader-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 150px;
+}
