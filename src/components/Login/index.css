@@ -15,7 +15,7 @@
     top: 326px;
     border-radius: 0px;
   }
-  
+
   .form-container {
     display: flex;
     flex-direction: column;
@@ -113,7 +113,7 @@
     height: 100vh;
     align-items: center;
   }
-  
+
   .form-container {
     font-family: Roboto;
     display: flex;
